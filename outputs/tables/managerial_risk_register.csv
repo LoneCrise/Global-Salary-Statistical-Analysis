@@ -1,0 +1,7 @@
+Risk,Supporting_Evidence,Business_Impact,Recommended_Mitigation
+Repeated salary observations,42 repeated observations were identified.,Repeated records may affect how representative the analysis is.,Verify record uniqueness when better employee identifiers are available.
+Unequal comparison group sizes,Remote = 58; On-site = 16.,The smaller On-site group may limit the comparison.,Collect additional comparable On-site observations.
+Salary outliers,13 experience-level IQR outliers were identified.,Unusual salaries may influence summary results.,Review unusual salary records and report sensitivity results.
+Job Family classification uncertainty,50 job titles were grouped into 5 Job Families.,Classification choices may affect group comparisons.,Review ambiguous job titles with subject-matter experts.
+External benchmark comparability,The one-sample test uses a historical U.S. occupational salary reference with a 16-record comparison group; source verification is pending.,The benchmark may not represent a comparable population.,Verify the official source and confirm that the benchmark population is comparable.
+Hypothetical policy assumptions,"The Goodness-of-Fit test uses proposed proportions of 20%, 35%, 30%, and 15%.",Proposed targets may not reflect actual HR requirements.,Validate policy targets with actual HR planning requirements before operational use.

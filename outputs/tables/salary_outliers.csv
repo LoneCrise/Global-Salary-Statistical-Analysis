@@ -1,0 +1,14 @@
+RowID,job_title,Job_Family,experience_level,salary_in_usd,Salary_Outlier
+253,Principal Data Engineer,Leadership,EX,600000,True
+98,Financial Data Analyst,Data Analytics,MI,450000,True
+34,Research Scientist,Data Science,MI,450000,True
+158,Applied Machine Learning Scientist,ML / AI,MI,423000,True
+226,Principal Data Scientist,Leadership,EX,416000,True
+64,Data Scientist,Data Science,SE,412000,True
+524,Data Analytics Lead,Leadership,SE,405000,True
+520,Applied Data Scientist,Data Science,SE,380000,True
+94,Lead Data Engineer,Leadership,SE,276000,True
+79,ML Engineer,ML / AI,MI,270000,True
+38,Machine Learning Engineer,ML / AI,EN,250000,True
+422,Data Science Manager,Leadership,MI,241000,True
+116,Machine Learning Scientist,ML / AI,EN,225000,True

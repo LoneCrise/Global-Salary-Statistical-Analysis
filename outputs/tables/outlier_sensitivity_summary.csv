@@ -1,0 +1,3 @@
+Scenario,Total_Records,Mean_Salary,Median_Salary,High_Salary_Count,High_Salary_Probability,High_Salary_Percentage
+All records,607,112297.86985172982,101570,244,0.40197693574958815,40.197693574958812
+Without flagged outliers,594,106678.12626262626,100000,231,0.3888888888888889,38.888888888888893

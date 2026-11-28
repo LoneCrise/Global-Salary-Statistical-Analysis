@@ -1,0 +1,2 @@
+Remote_N,Onsite_N,Remote_Median,Onsite_Median,Median_Difference,U_Statistic,P_Value,Alpha,Decision,Welch_P_Value,Decision_Consistency
+58,16,150000,134160,15840,538.5,0.33111924484782773,0.050000000000000003,Do not reject H0,0.23746553820730901,True

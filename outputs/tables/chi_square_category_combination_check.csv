@@ -1,0 +1,3 @@
+Scenario,Number_of_Categories,Minimum_Expected,Cells_Below_5,Assumption_Satisfied
+Scenario A,3,3.7265238879736406,1,False
+Scenario B,3,5.911037891268534,0,True

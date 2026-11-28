@@ -1,0 +1,2 @@
+Chi_Square_Statistic,Degrees_of_Freedom,P_Value,Alpha,Minimum_Expected,Cells_Below_5,Total_Observations,Decision
+183.765768940633,6,5.3785105199882303e-37,0.050000000000000003,5.911037891268534,0,607,Reject H0

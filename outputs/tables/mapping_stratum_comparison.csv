@@ -1,0 +1,3 @@
+Scenario,Stratum_Count,Remote_Count,Onsite_Count,Remote_Mean,Onsite_Mean,Mean_Difference
+Original,79,58,16,148153.03448275861,129326.5625,18826.471982758609
+Alternative,81,59,16,146658.91525423728,129326.5625,17332.352754237276

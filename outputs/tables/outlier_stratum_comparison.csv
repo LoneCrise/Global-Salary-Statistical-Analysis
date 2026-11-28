@@ -1,0 +1,3 @@
+Scenario,Stratum_Count,Remote_Count,Onsite_Count,Remote_Mean,Onsite_Mean,Mean_Difference
+All records,79,58,16,148153.03448275861,129326.5625,18826.471982758609
+Without flagged outliers,79,58,16,148153.03448275861,129326.5625,18826.471982758609

@@ -1,0 +1,17 @@
+Measure,Value
+Sample size,16.0
+Mean salary,106261.1875
+Median salary,104500.0
+Standard deviation,42058.26239748658
+Minimum salary,5679.0
+Maximum salary,165000.0
+Skewness,-0.6719655630168103
+Q1,81875.0
+Q3,138000.0
+IQR,56125.0
+Lower IQR boundary,-2312.5
+Upper IQR boundary,222187.5
+Potential outlier count,0.0
+Shapiro-Wilk statistic,0.9552547580943841
+Shapiro-Wilk p-value,0.5771827808328629
+Significance level,0.05
