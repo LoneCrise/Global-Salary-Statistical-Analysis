@@ -1,0 +1,14 @@
+
+# Data analysis and manipulation
+pandas
+numpy
+
+# Statistical analysis and hypothesis testing
+scipy
+
+# Data visualization
+matplotlib
+
+# Jupyter Notebook support
+jupyter
+ipykernel
