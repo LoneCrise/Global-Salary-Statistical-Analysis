@@ -1,0 +1,608 @@
+RowID,SampleKey,work_year,experience_level,employment_type,job_title,salary,salary_currency,salary_in_usd,employee_residence,remote_ratio,company_location,company_size,Job_Family,Salary_Band,High_Salary,Remote_Band,Comparable_Stratum,Salary_Outlier
+1,5944,2020,MI,FT,Data Scientist,70000,EUR,79833,DE,0,DE,L,Data Science,$60k-$120k,0,On-site,False,False
+2,11841,2020,SE,FT,Machine Learning Scientist,260000,USD,260000,JP,0,JP,S,ML / AI,$180k+,1,On-site,False,False
+3,17738,2020,SE,FT,Big Data Engineer,85000,GBP,109024,GB,50,GB,M,Data Engineering,$60k-$120k,0,Hybrid,True,False
+4,23635,2020,MI,FT,Product Data Analyst,20000,USD,20000,HN,0,HN,S,Data Analytics,Under $60k,0,On-site,False,False
+5,29532,2020,SE,FT,Machine Learning Engineer,150000,USD,150000,US,50,US,L,ML / AI,$120k-$180k,1,Hybrid,False,False
+6,35429,2020,EN,FT,Data Analyst,72000,USD,72000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+7,41326,2020,SE,FT,Lead Data Scientist,190000,USD,190000,US,100,US,S,Leadership,$180k+,1,Remote,False,False
+8,47223,2020,MI,FT,Data Scientist,11000000,HUF,35735,HU,50,HU,L,Data Science,Under $60k,0,Hybrid,False,False
+9,53120,2020,MI,FT,Business Data Analyst,135000,USD,135000,US,100,US,L,Data Analytics,$120k-$180k,1,Remote,False,False
+10,59017,2020,SE,FT,Lead Data Engineer,125000,USD,125000,NZ,50,NZ,S,Leadership,$120k-$180k,1,Hybrid,False,False
+11,64914,2020,EN,FT,Data Scientist,45000,EUR,51321,FR,0,FR,S,Data Science,Under $60k,0,On-site,False,False
+12,70811,2020,MI,FT,Data Scientist,3000000,INR,40481,IN,0,IN,L,Data Science,Under $60k,0,On-site,False,False
+13,76708,2020,EN,FT,Data Scientist,35000,EUR,39916,FR,0,FR,M,Data Science,Under $60k,0,On-site,False,False
+14,82605,2020,MI,FT,Lead Data Analyst,87000,USD,87000,US,100,US,L,Leadership,$60k-$120k,0,Remote,False,False
+15,88502,2020,MI,FT,Data Analyst,85000,USD,85000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+16,94399,2020,MI,FT,Data Analyst,8000,USD,8000,PK,50,PK,L,Data Analytics,Under $60k,0,Hybrid,False,False
+17,100296,2020,EN,FT,Data Engineer,4450000,JPY,41689,JP,100,JP,S,Data Engineering,Under $60k,0,Remote,False,False
+18,106193,2020,SE,FT,Big Data Engineer,100000,EUR,114047,PL,100,GB,S,Data Engineering,$60k-$120k,0,Remote,True,False
+19,112090,2020,EN,FT,Data Science Consultant,423000,INR,5707,IN,50,IN,M,Data Science,Under $60k,0,Hybrid,False,False
+20,117987,2020,MI,FT,Lead Data Engineer,56000,USD,56000,PT,100,US,M,Leadership,Under $60k,0,Remote,False,False
+21,123884,2020,MI,FT,Machine Learning Engineer,299000,CNY,43331,CN,0,CN,M,ML / AI,Under $60k,0,On-site,False,False
+22,129781,2020,MI,FT,Product Data Analyst,450000,INR,6072,IN,100,IN,L,Data Analytics,Under $60k,0,Remote,False,False
+23,135678,2020,SE,FT,Data Engineer,42000,EUR,47899,GR,50,GR,L,Data Engineering,Under $60k,0,Hybrid,True,False
+24,141575,2020,MI,FT,BI Data Analyst,98000,USD,98000,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+25,147472,2020,MI,FT,Lead Data Scientist,115000,USD,115000,AE,0,AE,L,Leadership,$60k-$120k,0,On-site,False,False
+26,153369,2020,EX,FT,Director of Data Science,325000,USD,325000,US,100,US,L,Leadership,$180k+,1,Remote,False,False
+27,159266,2020,EN,FT,Research Scientist,42000,USD,42000,NL,50,NL,L,Data Science,Under $60k,0,Hybrid,False,False
+28,165163,2020,SE,FT,Data Engineer,720000,MXN,33511,MX,0,MX,S,Data Engineering,Under $60k,0,On-site,True,False
+29,171060,2020,EN,CT,Business Data Analyst,100000,USD,100000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+30,176957,2020,SE,FT,Machine Learning Manager,157000,CAD,117104,CA,50,CA,L,Leadership,$60k-$120k,0,Hybrid,False,False
+31,182854,2020,MI,FT,Data Engineering Manager,51999,EUR,59303,DE,100,DE,S,Leadership,Under $60k,0,Remote,False,False
+32,188751,2020,EN,FT,Big Data Engineer,70000,USD,70000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+33,194648,2020,SE,FT,Data Scientist,60000,EUR,68428,GR,100,US,L,Data Science,$60k-$120k,0,Remote,False,False
+34,200545,2020,MI,FT,Research Scientist,450000,USD,450000,US,0,US,M,Data Science,$180k+,1,On-site,False,True
+35,206442,2020,MI,FT,Data Analyst,41000,EUR,46759,FR,50,FR,L,Data Analytics,Under $60k,0,Hybrid,False,False
+36,212339,2020,MI,FT,Data Engineer,65000,EUR,74130,AT,50,AT,L,Data Engineering,$60k-$120k,0,Hybrid,False,False
+37,218236,2020,MI,FT,Data Science Consultant,103000,USD,103000,US,100,US,L,Data Science,$60k-$120k,0,Remote,False,False
+38,224133,2020,EN,FT,Machine Learning Engineer,250000,USD,250000,US,50,US,L,ML / AI,$180k+,1,Hybrid,False,True
+39,230030,2020,EN,FT,Data Analyst,10000,USD,10000,NG,100,NG,S,Data Analytics,Under $60k,0,Remote,False,False
+40,235927,2020,EN,FT,Machine Learning Engineer,138000,USD,138000,US,100,US,S,ML / AI,$120k-$180k,1,Remote,False,False
+41,241824,2020,MI,FT,Data Scientist,45760,USD,45760,PH,100,US,S,Data Science,Under $60k,0,Remote,False,False
+42,247721,2020,EX,FT,Data Engineering Manager,70000,EUR,79833,ES,50,ES,L,Leadership,$60k-$120k,0,Hybrid,False,False
+43,253618,2020,MI,FT,Machine Learning Infrastructure Engineer,44000,EUR,50180,PT,0,PT,M,ML / AI,Under $60k,0,On-site,False,False
+44,259515,2020,MI,FT,Data Engineer,106000,USD,106000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+45,265412,2020,MI,FT,Data Engineer,88000,GBP,112872,GB,50,GB,L,Data Engineering,$60k-$120k,0,Hybrid,False,False
+46,271309,2020,EN,PT,ML Engineer,14000,EUR,15966,DE,100,DE,S,ML / AI,Under $60k,0,Remote,False,False
+47,277206,2020,MI,FT,Data Scientist,60000,GBP,76958,GB,100,GB,S,Data Science,$60k-$120k,0,Remote,False,False
+48,283103,2020,SE,FT,Data Engineer,188000,USD,188000,US,100,US,L,Data Engineering,$180k+,1,Remote,True,False
+49,289000,2020,MI,FT,Data Scientist,105000,USD,105000,US,100,US,L,Data Science,$60k-$120k,0,Remote,False,False
+50,294897,2020,MI,FT,Data Engineer,61500,EUR,70139,FR,50,FR,L,Data Engineering,$60k-$120k,0,Hybrid,False,False
+51,300794,2020,EN,FT,Data Analyst,450000,INR,6072,IN,0,IN,S,Data Analytics,Under $60k,0,On-site,False,False
+52,306691,2020,EN,FT,Data Analyst,91000,USD,91000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+53,312588,2020,EN,FT,AI Scientist,300000,DKK,45896,DK,50,DK,S,ML / AI,Under $60k,0,Hybrid,False,False
+54,318485,2020,EN,FT,Data Engineer,48000,EUR,54742,PK,100,DE,L,Data Engineering,Under $60k,0,Remote,False,False
+55,324382,2020,SE,FL,Computer Vision Engineer,60000,USD,60000,RU,100,US,S,ML / AI,$60k-$120k,0,Remote,False,False
+56,330279,2020,SE,FT,Principal Data Scientist,130000,EUR,148261,DE,100,DE,M,Leadership,$120k-$180k,1,Remote,False,False
+57,336176,2020,MI,FT,Data Scientist,34000,EUR,38776,ES,100,ES,M,Data Science,Under $60k,0,Remote,False,False
+58,342073,2020,MI,FT,Data Scientist,118000,USD,118000,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+59,347970,2020,SE,FT,Data Scientist,120000,USD,120000,US,50,US,L,Data Science,$120k-$180k,1,Hybrid,False,False
+60,353867,2020,MI,FT,Data Scientist,138350,USD,138350,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+61,359764,2020,MI,FT,Data Engineer,110000,USD,110000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+62,365661,2020,MI,FT,Data Engineer,130800,USD,130800,ES,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+63,371558,2020,EN,PT,Data Scientist,19000,EUR,21669,IT,50,IT,S,Data Science,Under $60k,0,Hybrid,False,False
+64,377455,2020,SE,FT,Data Scientist,412000,USD,412000,US,100,US,L,Data Science,$180k+,1,Remote,False,True
+65,383352,2020,SE,FT,Machine Learning Engineer,40000,EUR,45618,HR,100,HR,S,ML / AI,Under $60k,0,Remote,False,False
+66,389249,2020,EN,FT,Data Scientist,55000,EUR,62726,DE,50,DE,S,Data Science,$60k-$120k,0,Hybrid,False,False
+67,395146,2020,EN,FT,Data Scientist,43200,EUR,49268,DE,0,DE,S,Data Science,Under $60k,0,On-site,False,False
+68,401043,2020,SE,FT,Data Science Manager,190200,USD,190200,US,100,US,M,Leadership,$180k+,1,Remote,False,False
+69,406940,2020,EN,FT,Data Scientist,105000,USD,105000,US,100,US,S,Data Science,$60k-$120k,0,Remote,False,False
+70,412837,2020,SE,FT,Data Scientist,80000,EUR,91237,AT,0,AT,S,Data Science,$60k-$120k,0,On-site,False,False
+71,418734,2020,MI,FT,Data Scientist,55000,EUR,62726,FR,50,LU,S,Data Science,$60k-$120k,0,Hybrid,False,False
+72,424631,2020,MI,FT,Data Scientist,37000,EUR,42197,FR,50,FR,S,Data Science,Under $60k,0,Hybrid,False,False
+73,430528,2021,EN,FT,Research Scientist,60000,GBP,82528,GB,50,GB,L,Data Science,$60k-$120k,0,Hybrid,False,False
+74,436425,2021,EX,FT,BI Data Analyst,150000,USD,150000,IN,100,US,L,Data Analytics,$120k-$180k,1,Remote,False,False
+75,442322,2021,EX,FT,Head of Data,235000,USD,235000,US,100,US,L,Leadership,$180k+,1,Remote,False,False
+76,448219,2021,SE,FT,Data Scientist,45000,EUR,53192,FR,50,FR,L,Data Science,Under $60k,0,Hybrid,False,False
+77,454116,2021,MI,FT,BI Data Analyst,100000,USD,100000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+78,460013,2021,MI,PT,3D Computer Vision Researcher,400000,INR,5409,IN,50,IN,M,ML / AI,Under $60k,0,Hybrid,False,False
+79,465910,2021,MI,CT,ML Engineer,270000,USD,270000,US,100,US,L,ML / AI,$180k+,1,Remote,False,True
+80,471807,2021,EN,FT,Data Analyst,80000,USD,80000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+81,477704,2021,SE,FT,Data Analytics Engineer,67000,EUR,79197,DE,100,DE,L,Data Engineering,$60k-$120k,0,Remote,True,False
+82,483601,2021,MI,FT,Data Engineer,140000,USD,140000,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,False,False
+83,489498,2021,MI,FT,Applied Data Scientist,68000,CAD,54238,GB,50,CA,L,Data Science,Under $60k,0,Hybrid,False,False
+84,495395,2021,MI,FT,Machine Learning Engineer,40000,EUR,47282,ES,100,ES,S,ML / AI,Under $60k,0,Remote,False,False
+85,501292,2021,EX,FT,Director of Data Science,130000,EUR,153667,IT,100,PL,L,Leadership,$120k-$180k,1,Remote,False,False
+86,507189,2021,MI,FT,Data Engineer,110000,PLN,28476,PL,100,PL,L,Data Engineering,Under $60k,0,Remote,False,False
+87,513086,2021,EN,FT,Data Analyst,50000,EUR,59102,FR,50,FR,M,Data Analytics,Under $60k,0,Hybrid,False,False
+88,518983,2021,MI,FT,Data Analytics Engineer,110000,USD,110000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+89,524880,2021,SE,FT,Lead Data Analyst,170000,USD,170000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+90,530777,2021,SE,FT,Data Analyst,80000,USD,80000,BG,100,US,S,Data Analytics,$60k-$120k,0,Remote,False,False
+91,536674,2021,SE,FT,Marketing Data Analyst,75000,EUR,88654,GR,100,DK,L,Data Analytics,$60k-$120k,0,Remote,False,False
+92,542571,2021,EN,FT,Data Science Consultant,65000,EUR,76833,DE,100,DE,S,Data Science,$60k-$120k,0,Remote,False,False
+93,548468,2021,MI,FT,Lead Data Analyst,1450000,INR,19609,IN,100,IN,L,Leadership,Under $60k,0,Remote,False,False
+94,554365,2021,SE,FT,Lead Data Engineer,276000,USD,276000,US,0,US,L,Leadership,$180k+,1,On-site,False,True
+95,560262,2021,EN,FT,Data Scientist,2200000,INR,29751,IN,50,IN,L,Data Science,Under $60k,0,Hybrid,False,False
+96,566159,2021,MI,FT,Cloud Data Engineer,120000,SGD,89294,SG,50,SG,L,Data Engineering,$60k-$120k,0,Hybrid,False,False
+97,572056,2021,EN,PT,AI Scientist,12000,USD,12000,BR,100,US,S,ML / AI,Under $60k,0,Remote,False,False
+98,577953,2021,MI,FT,Financial Data Analyst,450000,USD,450000,US,100,US,L,Data Analytics,$180k+,1,Remote,False,True
+99,583850,2021,EN,FT,Computer Vision Software Engineer,70000,USD,70000,US,100,US,M,ML / AI,$60k-$120k,0,Remote,False,False
+100,589747,2021,MI,FT,Computer Vision Software Engineer,81000,EUR,95746,DE,100,US,S,ML / AI,$60k-$120k,0,Remote,False,False
+101,595644,2021,MI,FT,Data Analyst,75000,USD,75000,US,0,US,L,Data Analytics,$60k-$120k,0,On-site,False,False
+102,601541,2021,SE,FT,Data Engineer,150000,USD,150000,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,True,False
+103,607438,2021,MI,FT,BI Data Analyst,11000000,HUF,36259,HU,50,US,L,Data Analytics,Under $60k,0,Hybrid,False,False
+104,613335,2021,MI,FT,Data Analyst,62000,USD,62000,US,0,US,L,Data Analytics,$60k-$120k,0,On-site,False,False
+105,619232,2021,MI,FT,Data Scientist,73000,USD,73000,US,0,US,L,Data Science,$60k-$120k,0,On-site,False,False
+106,625129,2021,MI,FT,Data Analyst,37456,GBP,51519,GB,50,GB,L,Data Analytics,Under $60k,0,Hybrid,False,False
+107,631026,2021,MI,FT,Research Scientist,235000,CAD,187442,CA,100,CA,L,Data Science,$180k+,1,Remote,False,False
+108,636923,2021,SE,FT,Data Engineer,115000,USD,115000,US,100,US,S,Data Engineering,$60k-$120k,0,Remote,True,False
+109,642820,2021,SE,FT,Data Engineer,150000,USD,150000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+110,648717,2021,EN,FT,Data Engineer,2250000,INR,30428,IN,100,IN,L,Data Engineering,Under $60k,0,Remote,False,False
+111,654614,2021,SE,FT,Machine Learning Engineer,80000,EUR,94564,DE,50,DE,L,ML / AI,$60k-$120k,0,Hybrid,False,False
+112,660511,2021,SE,FT,Director of Data Engineering,82500,GBP,113476,GB,100,GB,M,Leadership,$60k-$120k,0,Remote,False,False
+113,666408,2021,SE,FT,Lead Data Engineer,75000,GBP,103160,GB,100,GB,S,Leadership,$60k-$120k,0,Remote,False,False
+114,672305,2021,EN,PT,AI Scientist,12000,USD,12000,PK,100,US,M,ML / AI,Under $60k,0,Remote,False,False
+115,678202,2021,MI,FT,Data Engineer,38400,EUR,45391,NL,100,NL,L,Data Engineering,Under $60k,0,Remote,False,False
+116,684099,2021,EN,FT,Machine Learning Scientist,225000,USD,225000,US,100,US,L,ML / AI,$180k+,1,Remote,False,True
+117,689996,2021,MI,FT,Data Scientist,50000,USD,50000,NG,100,NG,L,Data Science,Under $60k,0,Remote,False,False
+118,695893,2021,MI,FT,Data Science Engineer,34000,EUR,40189,GR,100,GR,M,Data Science,Under $60k,0,Remote,False,False
+119,701790,2021,EN,FT,Data Analyst,90000,USD,90000,US,100,US,S,Data Analytics,$60k-$120k,0,Remote,False,False
+120,707687,2021,MI,FT,Data Engineer,200000,USD,200000,US,100,US,L,Data Engineering,$180k+,1,Remote,False,False
+121,713584,2021,MI,FT,Big Data Engineer,60000,USD,60000,ES,50,RO,M,Data Engineering,$60k-$120k,0,Hybrid,False,False
+122,719481,2021,SE,FT,Principal Data Engineer,200000,USD,200000,US,100,US,M,Leadership,$180k+,1,Remote,False,False
+123,725378,2021,EN,FT,Data Analyst,50000,USD,50000,US,100,US,M,Data Analytics,Under $60k,0,Remote,False,False
+124,731275,2021,EN,FT,Applied Data Scientist,80000,GBP,110037,GB,0,GB,L,Data Science,$60k-$120k,0,On-site,False,False
+125,737172,2021,EN,PT,Data Analyst,8760,EUR,10354,ES,50,ES,M,Data Analytics,Under $60k,0,Hybrid,False,False
+126,743069,2021,MI,FT,Principal Data Scientist,151000,USD,151000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+127,748966,2021,SE,FT,Machine Learning Scientist,120000,USD,120000,US,50,US,S,ML / AI,$120k-$180k,1,Hybrid,False,False
+128,754863,2021,MI,FT,Data Scientist,700000,INR,9466,IN,0,IN,S,Data Science,Under $60k,0,On-site,False,False
+129,760760,2021,EN,FT,Machine Learning Engineer,20000,USD,20000,IN,100,IN,S,ML / AI,Under $60k,0,Remote,False,False
+130,766657,2021,SE,FT,Lead Data Scientist,3000000,INR,40570,IN,50,IN,L,Leadership,Under $60k,0,Hybrid,False,False
+131,772554,2021,EN,FT,Machine Learning Developer,100000,USD,100000,IQ,50,IQ,S,ML / AI,$60k-$120k,0,Hybrid,False,False
+132,778451,2021,EN,FT,Data Scientist,42000,EUR,49646,FR,50,FR,M,Data Science,Under $60k,0,Hybrid,False,False
+133,784348,2021,MI,FT,Applied Machine Learning Scientist,38400,USD,38400,VN,100,US,M,ML / AI,Under $60k,0,Remote,False,False
+134,790245,2021,SE,FT,Computer Vision Engineer,24000,USD,24000,BR,100,BR,M,ML / AI,Under $60k,0,Remote,False,False
+135,796142,2021,EN,FT,Data Scientist,100000,USD,100000,US,0,US,S,Data Science,$60k-$120k,0,On-site,False,False
+136,802039,2021,MI,FT,Data Analyst,90000,USD,90000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+137,807936,2021,MI,FT,ML Engineer,7000000,JPY,63711,JP,50,JP,S,ML / AI,$60k-$120k,0,Hybrid,False,False
+138,813833,2021,MI,FT,ML Engineer,8500000,JPY,77364,JP,50,JP,S,ML / AI,$60k-$120k,0,Hybrid,False,False
+139,819730,2021,SE,FT,Principal Data Scientist,220000,USD,220000,US,0,US,L,Leadership,$180k+,1,On-site,False,False
+140,825627,2021,EN,FT,Data Scientist,80000,USD,80000,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+141,831524,2021,MI,FT,Data Analyst,135000,USD,135000,US,100,US,L,Data Analytics,$120k-$180k,1,Remote,False,False
+142,837421,2021,SE,FT,Data Science Manager,240000,USD,240000,US,0,US,L,Leadership,$180k+,1,On-site,False,False
+143,843318,2021,SE,FT,Data Engineering Manager,150000,USD,150000,US,0,US,L,Leadership,$120k-$180k,1,On-site,False,False
+144,849215,2021,MI,FT,Data Scientist,82500,USD,82500,US,100,US,S,Data Science,$60k-$120k,0,Remote,False,False
+145,855112,2021,MI,FT,Data Engineer,100000,USD,100000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+146,861009,2021,SE,FT,Machine Learning Engineer,70000,EUR,82744,BE,50,BE,M,ML / AI,$60k-$120k,0,Hybrid,False,False
+147,866906,2021,MI,FT,Research Scientist,53000,EUR,62649,FR,50,FR,M,Data Science,$60k-$120k,0,Hybrid,False,False
+148,872803,2021,MI,FT,Data Engineer,90000,USD,90000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+149,878700,2021,SE,FT,Data Engineering Manager,153000,USD,153000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+150,884597,2021,SE,FT,Cloud Data Engineer,160000,USD,160000,BR,100,US,S,Data Engineering,$120k-$180k,1,Remote,True,False
+151,890494,2021,SE,FT,Director of Data Science,168000,USD,168000,JP,0,JP,S,Leadership,$120k-$180k,1,On-site,False,False
+152,896391,2021,MI,FT,Data Scientist,150000,USD,150000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+153,902288,2021,MI,FT,Data Scientist,95000,CAD,75774,CA,100,CA,L,Data Science,$60k-$120k,0,Remote,False,False
+154,908185,2021,EN,FT,Data Scientist,13400,USD,13400,UA,100,UA,L,Data Science,Under $60k,0,Remote,False,False
+155,914082,2021,SE,FT,Data Science Manager,144000,USD,144000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+156,919979,2021,SE,FT,Data Science Engineer,159500,CAD,127221,CA,50,CA,L,Data Science,$120k-$180k,1,Hybrid,False,False
+157,925876,2021,MI,FT,Data Scientist,160000,SGD,119059,SG,100,IL,M,Data Science,$60k-$120k,0,Remote,False,False
+158,931773,2021,MI,FT,Applied Machine Learning Scientist,423000,USD,423000,US,50,US,L,ML / AI,$180k+,1,Hybrid,False,True
+159,937670,2021,SE,FT,Data Analytics Manager,120000,USD,120000,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+160,943567,2021,EN,FT,Machine Learning Engineer,125000,USD,125000,US,100,US,S,ML / AI,$120k-$180k,1,Remote,False,False
+161,949464,2021,EX,FT,Head of Data,230000,USD,230000,RU,50,RU,L,Leadership,$180k+,1,Hybrid,False,False
+162,955361,2021,EX,FT,Head of Data Science,85000,USD,85000,RU,0,RU,M,Leadership,$60k-$120k,0,On-site,False,False
+163,961258,2021,MI,FT,Data Engineer,24000,EUR,28369,MT,50,MT,L,Data Engineering,Under $60k,0,Hybrid,False,False
+164,967155,2021,EN,FT,Data Science Consultant,54000,EUR,63831,DE,50,DE,L,Data Science,$60k-$120k,0,Hybrid,False,False
+165,973052,2021,EX,FT,Director of Data Science,110000,EUR,130026,DE,50,DE,M,Leadership,$120k-$180k,1,Hybrid,False,False
+166,978949,2021,SE,FT,Data Specialist,165000,USD,165000,US,100,US,L,Data Analytics,$120k-$180k,1,Remote,False,False
+167,984846,2021,EN,FT,Data Engineer,80000,USD,80000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+168,990743,2021,EX,FT,Director of Data Science,250000,USD,250000,US,0,US,L,Leadership,$180k+,1,On-site,False,False
+169,996640,2021,EN,FT,BI Data Analyst,55000,USD,55000,US,50,US,S,Data Analytics,Under $60k,0,Hybrid,False,False
+170,2534,2021,MI,FT,Data Architect,150000,USD,150000,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,False,False
+171,8431,2021,MI,FT,Data Architect,170000,USD,170000,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,False,False
+172,14328,2021,MI,FT,Data Engineer,60000,GBP,82528,GB,100,GB,L,Data Engineering,$60k-$120k,0,Remote,False,False
+173,20225,2021,EN,FT,Data Analyst,60000,USD,60000,US,100,US,S,Data Analytics,$60k-$120k,0,Remote,False,False
+174,26122,2021,SE,FT,Principal Data Scientist,235000,USD,235000,US,100,US,L,Leadership,$180k+,1,Remote,False,False
+175,32019,2021,SE,FT,Research Scientist,51400,EUR,60757,PT,50,PT,L,Data Science,$60k-$120k,0,Hybrid,False,False
+176,37916,2021,SE,FT,Data Engineering Manager,174000,USD,174000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+177,43813,2021,MI,FT,Data Scientist,58000,MXN,2859,MX,0,MX,S,Data Science,Under $60k,0,On-site,False,False
+178,49710,2021,MI,FT,Data Scientist,30400000,CLP,40038,CL,100,CL,L,Data Science,Under $60k,0,Remote,False,False
+179,55607,2021,EN,FT,Machine Learning Engineer,81000,USD,81000,US,50,US,S,ML / AI,$60k-$120k,0,Hybrid,False,False
+180,61504,2021,MI,FT,Data Scientist,420000,INR,5679,IN,100,US,S,Data Science,Under $60k,0,Remote,False,False
+181,67401,2021,MI,FT,Big Data Engineer,1672000,INR,22611,IN,0,IN,L,Data Engineering,Under $60k,0,On-site,False,False
+182,73298,2021,MI,FT,Data Scientist,76760,EUR,90734,DE,50,DE,L,Data Science,$60k-$120k,0,Hybrid,False,False
+183,79195,2021,MI,FT,Data Engineer,22000,EUR,26005,RO,0,US,L,Data Engineering,Under $60k,0,On-site,False,False
+184,85092,2021,SE,FT,Finance Data Analyst,45000,GBP,61896,GB,50,GB,L,Data Analytics,$60k-$120k,0,Hybrid,False,False
+185,90989,2021,MI,FL,Machine Learning Scientist,12000,USD,12000,PK,50,PK,M,ML / AI,Under $60k,0,Hybrid,False,False
+186,96886,2021,MI,FT,Data Engineer,4000,USD,4000,IR,100,IR,M,Data Engineering,Under $60k,0,Remote,False,False
+187,102783,2021,SE,FT,Data Analytics Engineer,50000,USD,50000,VN,100,GB,M,Data Engineering,Under $60k,0,Remote,True,False
+188,108680,2021,EX,FT,Data Science Consultant,59000,EUR,69741,FR,100,ES,S,Data Science,$60k-$120k,0,Remote,False,False
+189,114577,2021,SE,FT,Data Engineer,65000,EUR,76833,RO,50,GB,S,Data Engineering,$60k-$120k,0,Hybrid,True,False
+190,120474,2021,MI,FT,Machine Learning Engineer,74000,USD,74000,JP,50,JP,S,ML / AI,$60k-$120k,0,Hybrid,False,False
+191,126371,2021,SE,FT,Data Science Manager,152000,USD,152000,US,100,FR,L,Leadership,$120k-$180k,1,Remote,False,False
+192,132268,2021,EN,FT,Machine Learning Engineer,21844,USD,21844,CO,50,CO,M,ML / AI,Under $60k,0,Hybrid,False,False
+193,138165,2021,MI,FT,Big Data Engineer,18000,USD,18000,MD,0,MD,S,Data Engineering,Under $60k,0,On-site,False,False
+194,144062,2021,SE,FT,Data Science Manager,174000,USD,174000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+195,149959,2021,SE,FT,Research Scientist,120500,CAD,96113,CA,50,CA,L,Data Science,$60k-$120k,0,Hybrid,False,False
+196,155856,2021,MI,FT,Data Scientist,147000,USD,147000,US,50,US,L,Data Science,$120k-$180k,1,Hybrid,False,False
+197,161753,2021,EN,FT,BI Data Analyst,9272,USD,9272,KE,100,KE,S,Data Analytics,Under $60k,0,Remote,False,False
+198,167650,2021,SE,FT,Machine Learning Engineer,1799997,INR,24342,IN,100,IN,L,ML / AI,Under $60k,0,Remote,False,False
+199,173547,2021,SE,FT,Data Science Manager,4000000,INR,54094,IN,50,US,L,Leadership,Under $60k,0,Hybrid,False,False
+200,179444,2021,EN,FT,Data Science Consultant,90000,USD,90000,US,100,US,S,Data Science,$60k-$120k,0,Remote,False,False
+201,185341,2021,MI,FT,Data Scientist,52000,EUR,61467,DE,50,AT,M,Data Science,$60k-$120k,0,Hybrid,False,False
+202,191238,2021,SE,FT,Machine Learning Infrastructure Engineer,195000,USD,195000,US,100,US,M,ML / AI,$180k+,1,Remote,False,False
+203,197135,2021,MI,FT,Data Scientist,32000,EUR,37825,ES,100,ES,L,Data Science,Under $60k,0,Remote,False,False
+204,203032,2021,SE,FT,Research Scientist,50000,USD,50000,FR,100,US,S,Data Science,Under $60k,0,Remote,False,False
+205,208929,2021,MI,FT,Data Scientist,160000,USD,160000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+206,214826,2021,MI,FT,Data Scientist,69600,BRL,12901,BR,0,BR,S,Data Science,Under $60k,0,On-site,False,False
+207,220723,2021,SE,FT,Machine Learning Engineer,200000,USD,200000,US,100,US,L,ML / AI,$180k+,1,Remote,False,False
+208,226620,2021,SE,FT,Data Engineer,165000,USD,165000,US,0,US,M,Data Engineering,$120k-$180k,1,On-site,True,False
+209,232517,2021,MI,FL,Data Engineer,20000,USD,20000,IT,0,US,L,Data Engineering,Under $60k,0,On-site,False,False
+210,238414,2021,SE,FT,Data Analytics Manager,120000,USD,120000,US,0,US,L,Leadership,$120k-$180k,1,On-site,False,False
+211,244311,2021,MI,FT,Machine Learning Engineer,21000,EUR,24823,SI,50,SI,L,ML / AI,Under $60k,0,Hybrid,False,False
+212,250208,2021,MI,FT,Research Scientist,48000,EUR,56738,FR,50,FR,S,Data Science,Under $60k,0,Hybrid,False,False
+213,256105,2021,MI,FT,Data Engineer,48000,GBP,66022,HK,50,GB,S,Data Engineering,$60k-$120k,0,Hybrid,False,False
+214,262002,2021,EN,FT,Big Data Engineer,435000,INR,5882,IN,0,CH,L,Data Engineering,Under $60k,0,On-site,False,False
+215,267899,2021,EN,FT,Machine Learning Engineer,21000,EUR,24823,DE,50,DE,M,ML / AI,Under $60k,0,Hybrid,False,False
+216,273796,2021,SE,FT,Principal Data Engineer,185000,USD,185000,US,100,US,L,Leadership,$180k+,1,Remote,False,False
+217,279693,2021,EN,PT,Computer Vision Engineer,180000,DKK,28609,DK,50,DK,S,ML / AI,Under $60k,0,Hybrid,False,False
+218,285590,2021,MI,FT,Data Scientist,76760,EUR,90734,DE,50,DE,L,Data Science,$60k-$120k,0,Hybrid,False,False
+219,291487,2021,MI,FT,Machine Learning Engineer,75000,EUR,88654,BE,100,BE,M,ML / AI,$60k-$120k,0,Remote,False,False
+220,297384,2021,SE,FT,Data Analytics Manager,140000,USD,140000,US,100,US,L,Leadership,$120k-$180k,1,Remote,False,False
+221,303281,2021,MI,FT,Machine Learning Engineer,180000,PLN,46597,PL,100,PL,L,ML / AI,Under $60k,0,Remote,False,False
+222,309178,2021,MI,FT,Data Scientist,85000,GBP,116914,GB,50,GB,L,Data Science,$60k-$120k,0,Hybrid,False,False
+223,315075,2021,MI,FT,Data Scientist,2500000,INR,33808,IN,0,IN,M,Data Science,Under $60k,0,On-site,False,False
+224,320972,2021,MI,FT,Data Scientist,40900,GBP,56256,GB,50,GB,L,Data Science,Under $60k,0,Hybrid,False,False
+225,326869,2021,SE,FT,Machine Learning Scientist,225000,USD,225000,US,100,CA,L,ML / AI,$180k+,1,Remote,False,False
+226,332766,2021,EX,CT,Principal Data Scientist,416000,USD,416000,US,100,US,S,Leadership,$180k+,1,Remote,False,True
+227,338663,2021,SE,FT,Data Scientist,110000,CAD,87738,CA,100,CA,S,Data Science,$60k-$120k,0,Remote,False,False
+228,344560,2021,MI,FT,Data Scientist,75000,EUR,88654,DE,50,DE,L,Data Science,$60k-$120k,0,Hybrid,False,False
+229,350457,2021,SE,FT,Data Scientist,135000,USD,135000,US,0,US,L,Data Science,$120k-$180k,1,On-site,False,False
+230,356354,2021,SE,FT,Data Analyst,90000,CAD,71786,CA,100,CA,M,Data Analytics,$60k-$120k,0,Remote,False,False
+231,362251,2021,EN,FT,Big Data Engineer,1200000,INR,16228,IN,100,IN,L,Data Engineering,Under $60k,0,Remote,False,False
+232,368148,2021,SE,FT,ML Engineer,256000,USD,256000,US,100,US,S,ML / AI,$180k+,1,Remote,False,False
+233,374045,2021,SE,FT,Director of Data Engineering,200000,USD,200000,US,100,US,L,Leadership,$180k+,1,Remote,False,False
+234,379942,2021,SE,FT,Data Analyst,200000,USD,200000,US,100,US,L,Data Analytics,$180k+,1,Remote,False,False
+235,385839,2021,MI,FT,Data Architect,180000,USD,180000,US,100,US,L,Data Engineering,$180k+,1,Remote,False,False
+236,391736,2021,MI,FT,Head of Data Science,110000,USD,110000,US,0,US,S,Leadership,$60k-$120k,0,On-site,False,False
+237,397633,2021,MI,FT,Research Scientist,80000,CAD,63810,CA,100,CA,M,Data Science,$60k-$120k,0,Remote,False,False
+238,403530,2021,MI,FT,Data Scientist,39600,EUR,46809,ES,100,ES,M,Data Science,Under $60k,0,Remote,False,False
+239,409427,2021,EN,FT,Data Scientist,4000,USD,4000,VN,0,VN,M,Data Science,Under $60k,0,On-site,False,False
+240,415324,2021,EN,FT,Data Engineer,1600000,INR,21637,IN,50,IN,M,Data Engineering,Under $60k,0,Hybrid,False,False
+241,421221,2021,SE,FT,Data Scientist,130000,CAD,103691,CA,100,CA,L,Data Science,$60k-$120k,0,Remote,False,False
+242,427118,2021,MI,FT,Data Analyst,80000,USD,80000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+243,433015,2021,MI,FT,Data Engineer,110000,USD,110000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+244,438912,2021,SE,FT,Data Scientist,165000,USD,165000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+245,444809,2021,EN,FT,AI Scientist,1335000,INR,18053,IN,100,AS,S,ML / AI,Under $60k,0,Remote,False,False
+246,450706,2021,MI,FT,Data Engineer,52500,GBP,72212,GB,50,GB,L,Data Engineering,$60k-$120k,0,Hybrid,False,False
+247,456603,2021,EN,FT,Data Scientist,31000,EUR,36643,FR,50,FR,L,Data Science,Under $60k,0,Hybrid,False,False
+248,462500,2021,MI,FT,Data Engineer,108000,TRY,12103,TR,0,TR,M,Data Engineering,Under $60k,0,On-site,False,False
+249,468397,2021,SE,FT,Data Engineer,70000,GBP,96282,GB,50,GB,L,Data Engineering,$60k-$120k,0,Hybrid,True,False
+250,474294,2021,SE,FT,Principal Data Analyst,170000,USD,170000,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+251,480191,2021,MI,FT,Data Scientist,115000,USD,115000,US,50,US,L,Data Science,$60k-$120k,0,Hybrid,False,False
+252,486088,2021,EN,FT,Data Scientist,90000,USD,90000,US,100,US,S,Data Science,$60k-$120k,0,Remote,False,False
+253,491985,2021,EX,FT,Principal Data Engineer,600000,USD,600000,US,100,US,L,Leadership,$180k+,1,Remote,False,True
+254,497882,2021,EN,FT,Data Scientist,2100000,INR,28399,IN,100,IN,M,Data Science,Under $60k,0,Remote,False,False
+255,503779,2021,MI,FT,Data Analyst,93000,USD,93000,US,100,US,L,Data Analytics,$60k-$120k,0,Remote,False,False
+256,509676,2021,SE,FT,Big Data Architect,125000,CAD,99703,CA,50,CA,M,Data Engineering,$60k-$120k,0,Hybrid,True,False
+257,515573,2021,MI,FT,Data Engineer,200000,USD,200000,US,100,US,L,Data Engineering,$180k+,1,Remote,False,False
+258,521470,2021,SE,FT,Principal Data Scientist,147000,EUR,173762,DE,100,DE,M,Leadership,$120k-$180k,1,Remote,False,False
+259,527367,2021,SE,FT,Machine Learning Engineer,185000,USD,185000,US,50,US,L,ML / AI,$180k+,1,Hybrid,False,False
+260,533264,2021,EX,FT,Director of Data Science,120000,EUR,141846,DE,0,DE,L,Leadership,$120k-$180k,1,On-site,False,False
+261,539161,2021,MI,FT,Data Scientist,130000,USD,130000,US,50,US,L,Data Science,$120k-$180k,1,Hybrid,False,False
+262,545058,2021,SE,FT,Data Analyst,54000,EUR,63831,DE,50,DE,L,Data Analytics,$60k-$120k,0,Hybrid,False,False
+263,550955,2021,MI,FT,Data Scientist,1250000,INR,16904,IN,100,IN,S,Data Science,Under $60k,0,Remote,False,False
+264,556852,2021,SE,FT,Machine Learning Engineer,4900000,INR,66265,IN,0,IN,L,ML / AI,$60k-$120k,0,On-site,False,False
+265,562749,2021,MI,FT,Data Scientist,21600,EUR,25532,RS,100,DE,S,Data Science,Under $60k,0,Remote,False,False
+266,568646,2021,SE,FT,Lead Data Engineer,160000,USD,160000,PR,50,US,S,Leadership,$120k-$180k,1,Hybrid,False,False
+267,574543,2021,MI,FT,Data Engineer,93150,USD,93150,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,False,False
+268,580440,2021,MI,FT,Data Engineer,111775,USD,111775,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,False,False
+269,586337,2021,MI,FT,Data Engineer,250000,TRY,28016,TR,100,TR,M,Data Engineering,Under $60k,0,Remote,False,False
+270,592234,2021,EN,FT,Data Engineer,55000,EUR,65013,DE,50,DE,M,Data Engineering,$60k-$120k,0,Hybrid,False,False
+271,598131,2021,EN,FT,Data Engineer,72500,USD,72500,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+272,604028,2021,SE,FT,Computer Vision Engineer,102000,BRL,18907,BR,0,BR,M,ML / AI,Under $60k,0,On-site,False,False
+273,609925,2021,EN,FT,Data Science Consultant,65000,EUR,76833,DE,0,DE,L,Data Science,$60k-$120k,0,On-site,False,False
+274,615822,2021,EN,FT,Machine Learning Engineer,85000,USD,85000,NL,100,DE,S,ML / AI,$60k-$120k,0,Remote,False,False
+275,621719,2021,SE,FT,Data Scientist,65720,EUR,77684,FR,50,FR,M,Data Science,$60k-$120k,0,Hybrid,False,False
+276,627616,2021,EN,FT,Data Scientist,100000,USD,100000,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+277,633513,2021,EN,FT,Data Scientist,58000,USD,58000,US,50,US,L,Data Science,Under $60k,0,Hybrid,False,False
+278,639410,2021,SE,FT,AI Scientist,55000,USD,55000,ES,100,ES,L,ML / AI,Under $60k,0,Remote,False,False
+279,645307,2021,SE,FT,Data Scientist,180000,TRY,20171,TR,50,TR,L,Data Science,Under $60k,0,Hybrid,False,False
+280,651204,2021,EN,FT,Business Data Analyst,50000,EUR,59102,LU,100,LU,L,Data Analytics,Under $60k,0,Remote,False,False
+281,657101,2021,MI,FT,Data Engineer,112000,USD,112000,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,False,False
+282,662998,2021,EN,FT,Research Scientist,100000,USD,100000,JE,0,CN,L,Data Science,$60k-$120k,0,On-site,False,False
+283,668895,2021,MI,PT,Data Engineer,59000,EUR,69741,NL,100,NL,L,Data Engineering,$60k-$120k,0,Remote,False,False
+284,674792,2021,SE,CT,Staff Data Scientist,105000,USD,105000,US,100,US,M,Leadership,$60k-$120k,0,Remote,False,False
+285,680689,2021,MI,FT,Research Scientist,69999,USD,69999,CZ,50,CZ,L,Data Science,$60k-$120k,0,Hybrid,False,False
+286,686586,2021,SE,FT,Data Science Manager,7000000,INR,94665,IN,50,IN,L,Leadership,$60k-$120k,0,Hybrid,False,False
+287,692483,2021,SE,FT,Head of Data,87000,EUR,102839,SI,100,SI,L,Leadership,$60k-$120k,0,Remote,False,False
+288,698380,2021,MI,FT,Data Scientist,109000,USD,109000,US,50,US,L,Data Science,$60k-$120k,0,Hybrid,False,False
+289,704277,2021,MI,FT,Machine Learning Engineer,43200,EUR,51064,IT,50,IT,L,ML / AI,Under $60k,0,Hybrid,False,False
+290,710174,2022,SE,FT,Data Engineer,135000,USD,135000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+291,716071,2022,SE,FT,Data Analyst,155000,USD,155000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+292,721968,2022,SE,FT,Data Analyst,120600,USD,120600,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+293,727865,2022,MI,FT,Data Scientist,130000,USD,130000,US,0,US,M,Data Science,$120k-$180k,1,On-site,False,False
+294,733762,2022,MI,FT,Data Scientist,90000,USD,90000,US,0,US,M,Data Science,$60k-$120k,0,On-site,False,False
+295,739659,2022,MI,FT,Data Engineer,170000,USD,170000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+296,745556,2022,MI,FT,Data Engineer,150000,USD,150000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+297,751453,2022,SE,FT,Data Analyst,102100,USD,102100,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+298,757350,2022,SE,FT,Data Analyst,84900,USD,84900,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+299,763247,2022,SE,FT,Data Scientist,136620,USD,136620,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+300,769144,2022,SE,FT,Data Scientist,99360,USD,99360,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+301,775041,2022,SE,FT,Data Scientist,90000,GBP,117789,GB,0,GB,M,Data Science,$60k-$120k,0,On-site,False,False
+302,780938,2022,SE,FT,Data Scientist,80000,GBP,104702,GB,0,GB,M,Data Science,$60k-$120k,0,On-site,False,False
+303,786835,2022,SE,FT,Data Scientist,146000,USD,146000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+304,792732,2022,SE,FT,Data Scientist,123000,USD,123000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+305,798629,2022,EN,FT,Data Engineer,40000,GBP,52351,GB,100,GB,M,Data Engineering,Under $60k,0,Remote,False,False
+306,804526,2022,SE,FT,Data Analyst,99000,USD,99000,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+307,810423,2022,SE,FT,Data Analyst,116000,USD,116000,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+308,816320,2022,MI,FT,Data Analyst,106260,USD,106260,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+309,822217,2022,MI,FT,Data Analyst,126500,USD,126500,US,0,US,M,Data Analytics,$120k-$180k,1,On-site,False,False
+310,828114,2022,EX,FT,Data Engineer,242000,USD,242000,US,100,US,M,Data Engineering,$180k+,1,Remote,False,False
+311,834011,2022,EX,FT,Data Engineer,200000,USD,200000,US,100,US,M,Data Engineering,$180k+,1,Remote,False,False
+312,839908,2022,MI,FT,Data Scientist,50000,GBP,65438,GB,0,GB,M,Data Science,$60k-$120k,0,On-site,False,False
+313,845805,2022,MI,FT,Data Scientist,30000,GBP,39263,GB,0,GB,M,Data Science,Under $60k,0,On-site,False,False
+314,851702,2022,MI,FT,Data Engineer,60000,GBP,78526,GB,0,GB,M,Data Engineering,$60k-$120k,0,On-site,False,False
+315,857599,2022,MI,FT,Data Engineer,40000,GBP,52351,GB,0,GB,M,Data Engineering,Under $60k,0,On-site,False,False
+316,863496,2022,SE,FT,Data Scientist,165220,USD,165220,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+317,869393,2022,EN,FT,Data Engineer,35000,GBP,45807,GB,100,GB,M,Data Engineering,Under $60k,0,Remote,False,False
+318,875290,2022,SE,FT,Data Scientist,120160,USD,120160,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+319,881187,2022,SE,FT,Data Analyst,90320,USD,90320,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+320,887084,2022,SE,FT,Data Engineer,181940,USD,181940,US,0,US,M,Data Engineering,$180k+,1,On-site,True,False
+321,892981,2022,SE,FT,Data Engineer,132320,USD,132320,US,0,US,M,Data Engineering,$120k-$180k,1,On-site,True,False
+322,898878,2022,SE,FT,Data Engineer,220110,USD,220110,US,0,US,M,Data Engineering,$180k+,1,On-site,True,False
+323,904775,2022,SE,FT,Data Engineer,160080,USD,160080,US,0,US,M,Data Engineering,$120k-$180k,1,On-site,True,False
+324,910672,2022,SE,FT,Data Scientist,180000,USD,180000,US,0,US,L,Data Science,$180k+,1,On-site,False,False
+325,916569,2022,SE,FT,Data Scientist,120000,USD,120000,US,0,US,L,Data Science,$120k-$180k,1,On-site,False,False
+326,922466,2022,SE,FT,Data Analyst,124190,USD,124190,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+327,928363,2022,EX,FT,Data Analyst,130000,USD,130000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+328,934260,2022,EX,FT,Data Analyst,110000,USD,110000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+329,940157,2022,SE,FT,Data Analyst,170000,USD,170000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+330,946054,2022,MI,FT,Data Analyst,115500,USD,115500,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+331,951951,2022,SE,FT,Data Analyst,112900,USD,112900,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+332,957848,2022,SE,FT,Data Analyst,90320,USD,90320,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+333,963745,2022,SE,FT,Data Analyst,112900,USD,112900,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+334,969642,2022,SE,FT,Data Analyst,90320,USD,90320,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+335,975539,2022,SE,FT,Data Engineer,165400,USD,165400,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+336,981436,2022,SE,FT,Data Engineer,132320,USD,132320,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+337,987333,2022,MI,FT,Data Analyst,167000,USD,167000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+338,993230,2022,SE,FT,Data Engineer,243900,USD,243900,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+339,999127,2022,SE,FT,Data Analyst,136600,USD,136600,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+340,5021,2022,SE,FT,Data Analyst,109280,USD,109280,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+341,10918,2022,SE,FT,Data Engineer,128875,USD,128875,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+342,16815,2022,SE,FT,Data Engineer,93700,USD,93700,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+343,22712,2022,EX,FT,Head of Data Science,224000,USD,224000,US,100,US,M,Leadership,$180k+,1,Remote,False,False
+344,28609,2022,EX,FT,Head of Data Science,167875,USD,167875,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+345,34506,2022,EX,FT,Analytics Engineer,175000,USD,175000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+346,40403,2022,SE,FT,Data Engineer,156600,USD,156600,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+347,46300,2022,SE,FT,Data Engineer,108800,USD,108800,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,True,False
+348,52197,2022,SE,FT,Data Scientist,95550,USD,95550,US,0,US,M,Data Science,$60k-$120k,0,On-site,False,False
+349,58094,2022,SE,FT,Data Engineer,113000,USD,113000,US,0,US,L,Data Engineering,$60k-$120k,0,On-site,True,False
+350,63991,2022,SE,FT,Data Analyst,135000,USD,135000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+351,69888,2022,SE,FT,Data Science Manager,161342,USD,161342,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+352,75785,2022,SE,FT,Data Science Manager,137141,USD,137141,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+353,81682,2022,SE,FT,Data Scientist,167000,USD,167000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+354,87579,2022,SE,FT,Data Scientist,123000,USD,123000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+355,93476,2022,SE,FT,Data Engineer,60000,GBP,78526,GB,0,GB,M,Data Engineering,$60k-$120k,0,On-site,True,False
+356,99373,2022,SE,FT,Data Engineer,50000,GBP,65438,GB,0,GB,M,Data Engineering,$60k-$120k,0,On-site,True,False
+357,105270,2022,SE,FT,Data Scientist,150000,USD,150000,US,0,US,M,Data Science,$120k-$180k,1,On-site,False,False
+358,111167,2022,SE,FT,Data Scientist,211500,USD,211500,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+359,117064,2022,SE,FT,Data Architect,192400,USD,192400,CA,100,CA,M,Data Engineering,$180k+,1,Remote,True,False
+360,122961,2022,SE,FT,Data Architect,90700,USD,90700,CA,100,CA,M,Data Engineering,$60k-$120k,0,Remote,True,False
+361,128858,2022,SE,FT,Data Analyst,130000,USD,130000,CA,100,CA,M,Data Analytics,$120k-$180k,1,Remote,False,False
+362,134755,2022,SE,FT,Data Analyst,61300,USD,61300,CA,100,CA,M,Data Analytics,$60k-$120k,0,Remote,False,False
+363,140652,2022,SE,FT,Data Analyst,130000,USD,130000,CA,100,CA,M,Data Analytics,$120k-$180k,1,Remote,False,False
+364,146549,2022,SE,FT,Data Analyst,61300,USD,61300,CA,100,CA,M,Data Analytics,$60k-$120k,0,Remote,False,False
+365,152446,2022,SE,FT,Data Engineer,160000,USD,160000,US,0,US,L,Data Engineering,$120k-$180k,1,On-site,True,False
+366,158343,2022,SE,FT,Data Scientist,138600,USD,138600,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+367,164240,2022,SE,FT,Data Engineer,136000,USD,136000,US,0,US,M,Data Engineering,$120k-$180k,1,On-site,True,False
+368,170137,2022,MI,FT,Data Analyst,58000,USD,58000,US,0,US,S,Data Analytics,Under $60k,0,On-site,False,False
+369,176034,2022,EX,FT,Analytics Engineer,135000,USD,135000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+370,181931,2022,SE,FT,Data Scientist,170000,USD,170000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+371,187828,2022,SE,FT,Data Scientist,123000,USD,123000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+372,193725,2022,SE,FT,Machine Learning Engineer,189650,USD,189650,US,0,US,M,ML / AI,$180k+,1,On-site,False,False
+373,199622,2022,SE,FT,Machine Learning Engineer,164996,USD,164996,US,0,US,M,ML / AI,$120k-$180k,1,On-site,False,False
+374,205519,2022,MI,FT,ETL Developer,50000,EUR,54957,GR,0,GR,M,Data Engineering,Under $60k,0,On-site,False,False
+375,211416,2022,MI,FT,ETL Developer,50000,EUR,54957,GR,0,GR,M,Data Engineering,Under $60k,0,On-site,False,False
+376,217313,2022,EX,FT,Lead Data Engineer,150000,CAD,118187,CA,100,CA,S,Leadership,$60k-$120k,0,Remote,False,False
+377,223210,2022,SE,FT,Data Analyst,132000,USD,132000,US,0,US,M,Data Analytics,$120k-$180k,1,On-site,False,False
+378,229107,2022,SE,FT,Data Engineer,165400,USD,165400,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+379,235004,2022,SE,FT,Data Architect,208775,USD,208775,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+380,240901,2022,SE,FT,Data Architect,147800,USD,147800,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+381,246798,2022,SE,FT,Data Engineer,136994,USD,136994,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+382,252695,2022,SE,FT,Data Engineer,101570,USD,101570,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+383,258592,2022,SE,FT,Data Analyst,128875,USD,128875,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+384,264489,2022,SE,FT,Data Analyst,93700,USD,93700,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+385,270386,2022,EX,FT,Head of Machine Learning,6000000,INR,79039,IN,50,IN,L,Leadership,$60k-$120k,0,Hybrid,False,False
+386,276283,2022,SE,FT,Data Engineer,132320,USD,132320,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+387,282180,2022,EN,FT,Machine Learning Engineer,28500,GBP,37300,GB,100,GB,L,ML / AI,Under $60k,0,Remote,False,False
+388,288077,2022,SE,FT,Data Analyst,164000,USD,164000,US,0,US,M,Data Analytics,$120k-$180k,1,On-site,False,False
+389,293974,2022,SE,FT,Data Engineer,155000,USD,155000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+390,299871,2022,MI,FT,Machine Learning Engineer,95000,GBP,124333,GB,0,GB,M,ML / AI,$120k-$180k,1,On-site,False,False
+391,305768,2022,MI,FT,Machine Learning Engineer,75000,GBP,98158,GB,0,GB,M,ML / AI,$60k-$120k,0,On-site,False,False
+392,311665,2022,MI,FT,AI Scientist,120000,USD,120000,US,0,US,M,ML / AI,$120k-$180k,1,On-site,False,False
+393,317562,2022,SE,FT,Data Analyst,112900,USD,112900,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+394,323459,2022,SE,FT,Data Analyst,90320,USD,90320,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+395,329356,2022,SE,FT,Data Analytics Manager,145000,USD,145000,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+396,335253,2022,SE,FT,Data Analytics Manager,105400,USD,105400,US,100,US,M,Leadership,$60k-$120k,0,Remote,False,False
+397,341150,2022,MI,FT,Machine Learning Engineer,80000,EUR,87932,FR,100,DE,M,ML / AI,$60k-$120k,0,Remote,False,False
+398,347047,2022,MI,FT,Data Engineer,90000,GBP,117789,GB,0,GB,M,Data Engineering,$60k-$120k,0,On-site,False,False
+399,352944,2022,SE,FT,Data Scientist,215300,USD,215300,US,100,US,L,Data Science,$180k+,1,Remote,False,False
+400,358841,2022,SE,FT,Data Scientist,158200,USD,158200,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+401,364738,2022,SE,FT,Data Engineer,209100,USD,209100,US,100,US,L,Data Engineering,$180k+,1,Remote,True,False
+402,370635,2022,SE,FT,Data Engineer,154600,USD,154600,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,True,False
+403,376532,2022,SE,FT,Data Analyst,115934,USD,115934,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+404,382429,2022,SE,FT,Data Analyst,81666,USD,81666,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+405,388326,2022,SE,FT,Data Engineer,175000,USD,175000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+406,394223,2022,MI,FT,Data Engineer,75000,GBP,98158,GB,0,GB,M,Data Engineering,$60k-$120k,0,On-site,False,False
+407,400120,2022,MI,FT,Data Analyst,58000,USD,58000,US,0,US,S,Data Analytics,Under $60k,0,On-site,False,False
+408,406017,2022,SE,FT,Data Engineer,183600,USD,183600,US,100,US,L,Data Engineering,$180k+,1,Remote,True,False
+409,411914,2022,MI,FT,Data Analyst,40000,GBP,52351,GB,100,GB,M,Data Analytics,Under $60k,0,Remote,False,False
+410,417811,2022,SE,FT,Data Scientist,180000,USD,180000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+411,423708,2022,MI,FT,Data Scientist,55000,GBP,71982,GB,0,GB,M,Data Science,$60k-$120k,0,On-site,False,False
+412,429605,2022,MI,FT,Data Scientist,35000,GBP,45807,GB,0,GB,M,Data Science,Under $60k,0,On-site,False,False
+413,435502,2022,MI,FT,Data Engineer,60000,EUR,65949,GR,100,GR,M,Data Engineering,$60k-$120k,0,Remote,False,False
+414,441399,2022,MI,FT,Data Engineer,45000,EUR,49461,GR,100,GR,M,Data Engineering,Under $60k,0,Remote,False,False
+415,447296,2022,MI,FT,Data Engineer,60000,GBP,78526,GB,100,GB,M,Data Engineering,$60k-$120k,0,Remote,False,False
+416,453193,2022,MI,FT,Data Engineer,45000,GBP,58894,GB,100,GB,M,Data Engineering,Under $60k,0,Remote,False,False
+417,459090,2022,SE,FT,Data Scientist,260000,USD,260000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+418,464987,2022,SE,FT,Data Science Engineer,60000,USD,60000,AR,100,MX,L,Data Science,$60k-$120k,0,Remote,False,False
+419,470884,2022,MI,FT,Data Engineer,63900,USD,63900,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,False,False
+420,476781,2022,MI,FT,Machine Learning Scientist,160000,USD,160000,US,100,US,L,ML / AI,$120k-$180k,1,Remote,False,False
+421,482678,2022,MI,FT,Machine Learning Scientist,112300,USD,112300,US,100,US,L,ML / AI,$60k-$120k,0,Remote,False,False
+422,488575,2022,MI,FT,Data Science Manager,241000,USD,241000,US,100,US,M,Leadership,$180k+,1,Remote,False,True
+423,494472,2022,MI,FT,Data Science Manager,159000,USD,159000,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+424,500369,2022,SE,FT,Data Scientist,180000,USD,180000,US,0,US,M,Data Science,$180k+,1,On-site,False,False
+425,506266,2022,SE,FT,Data Scientist,80000,USD,80000,US,0,US,M,Data Science,$60k-$120k,0,On-site,False,False
+426,512163,2022,MI,FT,Data Engineer,82900,USD,82900,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,False,False
+427,518060,2022,SE,FT,Data Engineer,100800,USD,100800,US,100,US,L,Data Engineering,$60k-$120k,0,Remote,True,False
+428,523957,2022,MI,FT,Data Engineer,45000,EUR,49461,ES,100,ES,M,Data Engineering,Under $60k,0,Remote,False,False
+429,529854,2022,SE,FT,Data Scientist,140400,USD,140400,US,0,US,L,Data Science,$120k-$180k,1,On-site,False,False
+430,535751,2022,MI,FT,Data Analyst,30000,GBP,39263,GB,100,GB,M,Data Analytics,Under $60k,0,Remote,False,False
+431,541648,2022,MI,FT,Data Analyst,40000,EUR,43966,ES,100,ES,M,Data Analytics,Under $60k,0,Remote,False,False
+432,547545,2022,MI,FT,Data Analyst,30000,EUR,32974,ES,100,ES,M,Data Analytics,Under $60k,0,Remote,False,False
+433,553442,2022,MI,FT,Data Engineer,80000,EUR,87932,ES,100,ES,M,Data Engineering,$60k-$120k,0,Remote,False,False
+434,559339,2022,MI,FT,Data Engineer,70000,EUR,76940,ES,100,ES,M,Data Engineering,$60k-$120k,0,Remote,False,False
+435,565236,2022,MI,FT,Data Engineer,80000,GBP,104702,GB,100,GB,M,Data Engineering,$60k-$120k,0,Remote,False,False
+436,571133,2022,MI,FT,Data Engineer,70000,GBP,91614,GB,100,GB,M,Data Engineering,$60k-$120k,0,Remote,False,False
+437,577030,2022,MI,FT,Data Engineer,60000,EUR,65949,ES,100,ES,M,Data Engineering,$60k-$120k,0,Remote,False,False
+438,582927,2022,MI,FT,Data Engineer,80000,EUR,87932,GR,100,GR,M,Data Engineering,$60k-$120k,0,Remote,False,False
+439,588824,2022,SE,FT,Machine Learning Engineer,189650,USD,189650,US,0,US,M,ML / AI,$180k+,1,On-site,False,False
+440,594721,2022,SE,FT,Machine Learning Engineer,164996,USD,164996,US,0,US,M,ML / AI,$120k-$180k,1,On-site,False,False
+441,600618,2022,MI,FT,Data Analyst,40000,EUR,43966,GR,100,GR,M,Data Analytics,Under $60k,0,Remote,False,False
+442,606515,2022,MI,FT,Data Analyst,30000,EUR,32974,GR,100,GR,M,Data Analytics,Under $60k,0,Remote,False,False
+443,612412,2022,MI,FT,Data Engineer,75000,GBP,98158,GB,100,GB,M,Data Engineering,$60k-$120k,0,Remote,False,False
+444,618309,2022,MI,FT,Data Engineer,60000,GBP,78526,GB,100,GB,M,Data Engineering,$60k-$120k,0,Remote,False,False
+445,624206,2022,SE,FT,Data Scientist,215300,USD,215300,US,0,US,L,Data Science,$180k+,1,On-site,False,False
+446,630103,2022,MI,FT,Data Engineer,70000,EUR,76940,GR,100,GR,M,Data Engineering,$60k-$120k,0,Remote,False,False
+447,636000,2022,SE,FT,Data Engineer,209100,USD,209100,US,100,US,L,Data Engineering,$180k+,1,Remote,True,False
+448,641897,2022,SE,FT,Data Engineer,154600,USD,154600,US,100,US,L,Data Engineering,$120k-$180k,1,Remote,True,False
+449,647794,2022,SE,FT,Data Engineer,180000,USD,180000,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+450,653691,2022,EN,FT,ML Engineer,20000,EUR,21983,PT,100,PT,L,ML / AI,Under $60k,0,Remote,False,False
+451,659588,2022,SE,FT,Data Engineer,80000,USD,80000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+452,665485,2022,MI,FT,Machine Learning Developer,100000,CAD,78791,CA,100,CA,M,ML / AI,$60k-$120k,0,Remote,False,False
+453,671382,2022,EX,FT,Director of Data Science,250000,CAD,196979,CA,50,CA,L,Leadership,$180k+,1,Hybrid,False,False
+454,677279,2022,MI,FT,Machine Learning Engineer,120000,USD,120000,US,100,US,S,ML / AI,$120k-$180k,1,Remote,False,False
+455,683176,2022,EN,FT,Computer Vision Engineer,125000,USD,125000,US,0,US,M,ML / AI,$120k-$180k,1,On-site,False,False
+456,689073,2022,MI,FT,NLP Engineer,240000,CNY,37236,US,50,US,L,ML / AI,Under $60k,0,Hybrid,False,False
+457,694970,2022,SE,FT,Data Engineer,105000,USD,105000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+458,700867,2022,SE,FT,Lead Machine Learning Engineer,80000,EUR,87932,DE,0,DE,M,Leadership,$60k-$120k,0,On-site,False,False
+459,706764,2022,MI,FT,Business Data Analyst,1400000,INR,18442,IN,100,IN,M,Data Analytics,Under $60k,0,Remote,False,False
+460,712661,2022,MI,FT,Data Scientist,2400000,INR,31615,IN,100,IN,L,Data Science,Under $60k,0,Remote,False,False
+461,718558,2022,MI,FT,Machine Learning Infrastructure Engineer,53000,EUR,58255,PT,50,PT,L,ML / AI,Under $60k,0,Hybrid,False,False
+462,724455,2022,EN,FT,Financial Data Analyst,100000,USD,100000,US,50,US,L,Data Analytics,$60k-$120k,0,Hybrid,False,False
+463,730352,2022,MI,PT,Data Engineer,50000,EUR,54957,DE,50,DE,L,Data Engineering,Under $60k,0,Hybrid,False,False
+464,736249,2022,EN,FT,Data Scientist,1400000,INR,18442,IN,100,IN,M,Data Science,Under $60k,0,Remote,False,False
+465,742146,2022,SE,FT,Principal Data Scientist,148000,EUR,162674,DE,100,DE,M,Leadership,$120k-$180k,1,Remote,False,False
+466,748043,2022,EN,FT,Data Engineer,120000,USD,120000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,False,False
+467,753940,2022,SE,FT,Research Scientist,144000,USD,144000,US,50,US,L,Data Science,$120k-$180k,1,Hybrid,False,False
+468,759837,2022,SE,FT,Data Scientist,104890,USD,104890,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+469,765734,2022,SE,FT,Data Engineer,100000,USD,100000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+470,771631,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+471,777528,2022,MI,FT,Data Analyst,135000,USD,135000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+472,783425,2022,MI,FT,Data Analyst,50000,USD,50000,US,100,US,M,Data Analytics,Under $60k,0,Remote,False,False
+473,789322,2022,SE,FT,Data Scientist,220000,USD,220000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+474,795219,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+475,801116,2022,MI,FT,Data Scientist,140000,GBP,183228,GB,0,GB,M,Data Science,$180k+,1,On-site,False,False
+476,807013,2022,MI,FT,Data Scientist,70000,GBP,91614,GB,0,GB,M,Data Science,$60k-$120k,0,On-site,False,False
+477,812910,2022,SE,FT,Data Scientist,185100,USD,185100,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+478,818807,2022,SE,FT,Machine Learning Engineer,220000,USD,220000,US,100,US,M,ML / AI,$180k+,1,Remote,False,False
+479,824704,2022,MI,FT,Data Scientist,200000,USD,200000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+480,830601,2022,MI,FT,Data Scientist,120000,USD,120000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+481,836498,2022,SE,FT,Machine Learning Engineer,120000,USD,120000,AE,100,AE,S,ML / AI,$120k-$180k,1,Remote,False,False
+482,842395,2022,SE,FT,Machine Learning Engineer,65000,USD,65000,AE,100,AE,S,ML / AI,$60k-$120k,0,Remote,False,False
+483,848292,2022,EX,FT,Data Engineer,324000,USD,324000,US,100,US,M,Data Engineering,$180k+,1,Remote,False,False
+484,854189,2022,EX,FT,Data Engineer,216000,USD,216000,US,100,US,M,Data Engineering,$180k+,1,Remote,False,False
+485,860086,2022,SE,FT,Data Engineer,210000,USD,210000,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+486,865983,2022,SE,FT,Machine Learning Engineer,120000,USD,120000,US,100,US,M,ML / AI,$120k-$180k,1,Remote,False,False
+487,871880,2022,SE,FT,Data Scientist,230000,USD,230000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+488,877777,2022,EN,PT,Data Scientist,100000,USD,100000,DZ,50,DZ,M,Data Science,$60k-$120k,0,Hybrid,False,False
+489,883674,2022,MI,FL,Data Scientist,100000,USD,100000,CA,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+490,889571,2022,EN,CT,Applied Machine Learning Scientist,29000,EUR,31875,TN,100,CZ,M,ML / AI,Under $60k,0,Remote,False,False
+491,895468,2022,SE,FT,Head of Data,200000,USD,200000,MY,100,US,M,Leadership,$180k+,1,Remote,False,False
+492,901365,2022,MI,FT,Principal Data Analyst,75000,USD,75000,CA,100,CA,S,Leadership,$60k-$120k,0,Remote,False,False
+493,907262,2022,MI,FT,Data Scientist,150000,PLN,35590,PL,100,PL,L,Data Science,Under $60k,0,Remote,False,False
+494,913159,2022,SE,FT,Machine Learning Developer,100000,CAD,78791,CA,100,CA,M,ML / AI,$60k-$120k,0,Remote,False,False
+495,919056,2022,SE,FT,Data Scientist,100000,USD,100000,BR,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+496,924953,2022,MI,FT,Machine Learning Scientist,153000,USD,153000,US,50,US,M,ML / AI,$120k-$180k,1,Hybrid,False,False
+497,930850,2022,EN,FT,Data Engineer,52800,EUR,58035,PK,100,DE,M,Data Engineering,Under $60k,0,Remote,False,False
+498,936747,2022,SE,FT,Data Scientist,165000,USD,165000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+499,942644,2022,SE,FT,Research Scientist,85000,EUR,93427,FR,50,FR,L,Data Science,$60k-$120k,0,Hybrid,False,False
+500,948541,2022,EN,FT,Data Scientist,66500,CAD,52396,CA,100,CA,L,Data Science,Under $60k,0,Remote,False,False
+501,954438,2022,SE,FT,Machine Learning Engineer,57000,EUR,62651,NL,100,NL,L,ML / AI,$60k-$120k,0,Remote,False,False
+502,960335,2022,MI,FT,Head of Data,30000,EUR,32974,EE,100,EE,S,Leadership,Under $60k,0,Remote,False,False
+503,966232,2022,EN,FT,Data Scientist,40000,USD,40000,JP,100,MY,L,Data Science,Under $60k,0,Remote,False,False
+504,972129,2022,MI,FT,Machine Learning Engineer,121000,AUD,87425,AU,100,AU,L,ML / AI,$60k-$120k,0,Remote,False,False
+505,978026,2022,SE,FT,Data Engineer,115000,USD,115000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+506,983923,2022,EN,FT,Data Scientist,120000,AUD,86703,AU,50,AU,M,Data Science,$60k-$120k,0,Hybrid,False,False
+507,989820,2022,MI,FT,Applied Machine Learning Scientist,75000,USD,75000,BO,100,US,L,ML / AI,$60k-$120k,0,Remote,False,False
+508,995717,2022,MI,FT,Research Scientist,59000,EUR,64849,AT,0,AT,L,Data Science,$60k-$120k,0,On-site,False,False
+509,1611,2022,EN,FT,Research Scientist,120000,USD,120000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+510,7508,2022,MI,FT,Applied Data Scientist,157000,USD,157000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+511,13405,2022,EN,FT,Computer Vision Software Engineer,150000,USD,150000,AU,100,AU,S,ML / AI,$120k-$180k,1,Remote,False,False
+512,19302,2022,MI,FT,Business Data Analyst,90000,CAD,70912,CA,50,CA,L,Data Analytics,$60k-$120k,0,Hybrid,False,False
+513,25199,2022,EN,FT,Data Engineer,65000,USD,65000,US,100,US,S,Data Engineering,$60k-$120k,0,Remote,False,False
+514,31096,2022,SE,FT,Machine Learning Engineer,65000,EUR,71444,IE,100,IE,S,ML / AI,$60k-$120k,0,Remote,False,False
+515,36993,2022,EN,FT,Data Analytics Engineer,20000,USD,20000,PK,0,PK,M,Data Engineering,Under $60k,0,On-site,False,False
+516,42890,2022,MI,FT,Data Scientist,48000,USD,48000,RU,100,US,S,Data Science,Under $60k,0,Remote,False,False
+517,48787,2022,SE,FT,Data Science Manager,152500,USD,152500,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+518,54684,2022,MI,FT,Data Engineer,62000,EUR,68147,FR,100,FR,M,Data Engineering,$60k-$120k,0,Remote,False,False
+519,60581,2022,MI,FT,Data Scientist,115000,CHF,122346,CH,0,CH,L,Data Science,$120k-$180k,1,On-site,False,False
+520,66478,2022,SE,FT,Applied Data Scientist,380000,USD,380000,US,100,US,L,Data Science,$180k+,1,Remote,False,True
+521,72375,2022,MI,FT,Data Scientist,88000,CAD,69336,CA,100,CA,M,Data Science,$60k-$120k,0,Remote,False,False
+522,78272,2022,EN,FT,Computer Vision Engineer,10000,USD,10000,PT,100,LU,M,ML / AI,Under $60k,0,Remote,False,False
+523,84169,2022,MI,FT,Data Analyst,20000,USD,20000,GR,100,GR,S,Data Analytics,Under $60k,0,Remote,False,False
+524,90066,2022,SE,FT,Data Analytics Lead,405000,USD,405000,US,100,US,L,Leadership,$180k+,1,Remote,False,True
+525,95963,2022,MI,FT,Data Scientist,135000,USD,135000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+526,101860,2022,SE,FT,Applied Data Scientist,177000,USD,177000,US,100,US,L,Data Science,$120k-$180k,1,Remote,False,False
+527,107757,2022,MI,FT,Data Scientist,78000,USD,78000,US,100,US,M,Data Science,$60k-$120k,0,Remote,False,False
+528,113654,2022,SE,FT,Data Analyst,135000,USD,135000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+529,119551,2022,SE,FT,Data Analyst,100000,USD,100000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+530,125448,2022,SE,FT,Data Analyst,90320,USD,90320,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+531,131345,2022,MI,FT,Data Analyst,85000,USD,85000,CA,0,CA,M,Data Analytics,$60k-$120k,0,On-site,False,False
+532,137242,2022,MI,FT,Data Analyst,75000,USD,75000,CA,0,CA,M,Data Analytics,$60k-$120k,0,On-site,False,False
+533,143139,2022,SE,FT,Machine Learning Engineer,214000,USD,214000,US,100,US,M,ML / AI,$180k+,1,Remote,False,False
+534,149036,2022,SE,FT,Machine Learning Engineer,192600,USD,192600,US,100,US,M,ML / AI,$180k+,1,Remote,False,False
+535,154933,2022,SE,FT,Data Architect,266400,USD,266400,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+536,160830,2022,SE,FT,Data Architect,213120,USD,213120,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+537,166727,2022,SE,FT,Data Analyst,112900,USD,112900,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+538,172624,2022,SE,FT,Data Engineer,155000,USD,155000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+539,178521,2022,MI,FT,Data Scientist,141300,USD,141300,US,0,US,M,Data Science,$120k-$180k,1,On-site,False,False
+540,184418,2022,MI,FT,Data Scientist,102100,USD,102100,US,0,US,M,Data Science,$60k-$120k,0,On-site,False,False
+541,190315,2022,SE,FT,Data Analyst,115934,USD,115934,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+542,196212,2022,SE,FT,Data Analyst,81666,USD,81666,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+543,202109,2022,MI,FT,Data Engineer,206699,USD,206699,US,0,US,M,Data Engineering,$180k+,1,On-site,False,False
+544,208006,2022,MI,FT,Data Engineer,99100,USD,99100,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,False,False
+545,213903,2022,SE,FT,Data Engineer,130000,USD,130000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+546,219800,2022,SE,FT,Data Engineer,115000,USD,115000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+547,225697,2022,SE,FT,Data Engineer,110500,USD,110500,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+548,231594,2022,SE,FT,Data Engineer,130000,USD,130000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+549,237491,2022,SE,FT,Data Analyst,99050,USD,99050,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+550,243388,2022,SE,FT,Data Engineer,160000,USD,160000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+551,249285,2022,SE,FT,Data Scientist,205300,USD,205300,US,0,US,L,Data Science,$180k+,1,On-site,False,False
+552,255182,2022,SE,FT,Data Scientist,140400,USD,140400,US,0,US,L,Data Science,$120k-$180k,1,On-site,False,False
+553,261079,2022,SE,FT,Data Scientist,176000,USD,176000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+554,266976,2022,SE,FT,Data Scientist,144000,USD,144000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+555,272873,2022,SE,FT,Data Engineer,200100,USD,200100,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+556,278770,2022,SE,FT,Data Engineer,160000,USD,160000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+557,284667,2022,SE,FT,Data Engineer,145000,USD,145000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+558,290564,2022,SE,FT,Data Engineer,70500,USD,70500,US,0,US,M,Data Engineering,$60k-$120k,0,On-site,True,False
+559,296461,2022,SE,FT,Data Scientist,205300,USD,205300,US,0,US,M,Data Science,$180k+,1,On-site,False,False
+560,302358,2022,SE,FT,Data Scientist,140400,USD,140400,US,0,US,M,Data Science,$120k-$180k,1,On-site,False,False
+561,308255,2022,SE,FT,Analytics Engineer,205300,USD,205300,US,0,US,M,Data Engineering,$180k+,1,On-site,True,False
+562,314152,2022,SE,FT,Analytics Engineer,184700,USD,184700,US,0,US,M,Data Engineering,$180k+,1,On-site,True,False
+563,320049,2022,SE,FT,Data Engineer,175100,USD,175100,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+564,325946,2022,SE,FT,Data Engineer,140250,USD,140250,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+565,331843,2022,SE,FT,Data Analyst,116150,USD,116150,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+566,337740,2022,SE,FT,Data Engineer,54000,USD,54000,US,0,US,M,Data Engineering,Under $60k,0,On-site,True,False
+567,343637,2022,SE,FT,Data Analyst,170000,USD,170000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+568,349534,2022,MI,FT,Data Analyst,50000,GBP,65438,GB,0,GB,M,Data Analytics,$60k-$120k,0,On-site,False,False
+569,355431,2022,SE,FT,Data Analyst,80000,USD,80000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+570,361328,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+571,367225,2022,SE,FT,Data Scientist,210000,USD,210000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+572,373122,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+573,379019,2022,SE,FT,Data Analyst,100000,USD,100000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+574,384916,2022,SE,FT,Data Analyst,69000,USD,69000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+575,390813,2022,SE,FT,Data Scientist,210000,USD,210000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+576,396710,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+577,402607,2022,SE,FT,Data Scientist,210000,USD,210000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+578,408504,2022,SE,FT,Data Analyst,150075,USD,150075,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+579,414401,2022,SE,FT,Data Engineer,100000,USD,100000,US,100,US,M,Data Engineering,$60k-$120k,0,Remote,True,False
+580,420298,2022,SE,FT,Data Engineer,25000,USD,25000,US,100,US,M,Data Engineering,Under $60k,0,Remote,True,False
+581,426195,2022,SE,FT,Data Analyst,126500,USD,126500,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+582,432092,2022,SE,FT,Data Analyst,106260,USD,106260,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+583,437989,2022,SE,FT,Data Engineer,220110,USD,220110,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+584,443886,2022,SE,FT,Data Engineer,160080,USD,160080,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+585,449783,2022,SE,FT,Data Analyst,105000,USD,105000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+586,455680,2022,SE,FT,Data Analyst,110925,USD,110925,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+587,461577,2022,MI,FT,Data Analyst,35000,GBP,45807,GB,0,GB,M,Data Analytics,Under $60k,0,On-site,False,False
+588,467474,2022,SE,FT,Data Scientist,140000,USD,140000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+589,473371,2022,SE,FT,Data Analyst,99000,USD,99000,US,0,US,M,Data Analytics,$60k-$120k,0,On-site,False,False
+590,479268,2022,SE,FT,Data Analyst,60000,USD,60000,US,100,US,M,Data Analytics,$60k-$120k,0,Remote,False,False
+591,485165,2022,SE,FT,Data Architect,192564,USD,192564,US,100,US,M,Data Engineering,$180k+,1,Remote,True,False
+592,491062,2022,SE,FT,Data Architect,144854,USD,144854,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+593,496959,2022,SE,FT,Data Scientist,230000,USD,230000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+594,502856,2022,SE,FT,Data Scientist,150000,USD,150000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+595,508753,2022,SE,FT,Data Analytics Manager,150260,USD,150260,US,100,US,M,Leadership,$120k-$180k,1,Remote,False,False
+596,514650,2022,SE,FT,Data Analytics Manager,109280,USD,109280,US,100,US,M,Leadership,$60k-$120k,0,Remote,False,False
+597,520547,2022,SE,FT,Data Scientist,210000,USD,210000,US,100,US,M,Data Science,$180k+,1,Remote,False,False
+598,526444,2022,SE,FT,Data Analyst,170000,USD,170000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+599,532341,2022,MI,FT,Data Scientist,160000,USD,160000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+600,538238,2022,MI,FT,Data Scientist,130000,USD,130000,US,100,US,M,Data Science,$120k-$180k,1,Remote,False,False
+601,544135,2022,EN,FT,Data Analyst,67000,USD,67000,CA,0,CA,M,Data Analytics,$60k-$120k,0,On-site,False,False
+602,550032,2022,EN,FT,Data Analyst,52000,USD,52000,CA,0,CA,M,Data Analytics,Under $60k,0,On-site,False,False
+603,555929,2022,SE,FT,Data Engineer,154000,USD,154000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+604,561826,2022,SE,FT,Data Engineer,126000,USD,126000,US,100,US,M,Data Engineering,$120k-$180k,1,Remote,True,False
+605,567723,2022,SE,FT,Data Analyst,129000,USD,129000,US,0,US,M,Data Analytics,$120k-$180k,1,On-site,False,False
+606,573620,2022,SE,FT,Data Analyst,150000,USD,150000,US,100,US,M,Data Analytics,$120k-$180k,1,Remote,False,False
+607,579517,2022,MI,FT,AI Scientist,200000,USD,200000,IN,100,US,L,ML / AI,$180k+,1,Remote,False,False
