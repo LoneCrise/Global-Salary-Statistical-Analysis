@@ -58,22 +58,22 @@ global-salary-statistical-analysis/
 ├── requirements.txt
 │
 ├── data/
-│   ├── cleaned/
-│   │   └── ds_salaries.csv
 │   └── processed/
-│       └── ds_salaries_prepared.csv
+│          └── ds_salaries_prepared.csv
+│--ds_salaries.csv ( it has been used)
 │
-├── notebooks/
-│   ├── 01_data_audit.ipynb
-│   ├── 02_data_preparation.ipynb
-│   ├── 03_descriptive_analysis.ipynb
-│   ├── 04_conditional_probability.ipynb
-│   ├── 05_one_sample_test.ipynb
-│   ├── 06_two_sample_test.ipynb
-│   ├── 07_chi_square_independence.ipynb
-│   ├── 08_chi_square_gof.ipynb
-│   ├── 09_sensitivity_analysis.ipynb
-│   └── 10_managerial_synthesis.ipynb
+│
+|
+|──01_data_audit.ipynb
+│── 02_data_preparation.ipynb
+│── 03_descriptive_analysis.ipynb
+│── 04_conditional_probability.ipynb
+│── 05_one_sample_test.ipynb
+│── 06_two_sample_test.ipynb
+│── 07_chi_square_independence.ipynb
+│── 08_chi_square_gof.ipynb
+│── 09_sensitivity_analysis.ipynb
+│── 10_managerial_synthesis.ipynb
 │
 └── outputs/
     ├── charts/
@@ -274,6 +274,28 @@ The analysis found strong statistical evidence of an association between Experie
 Remote employees had a higher observed mean salary in the selected comparable group, but the difference was not statistically significant.
 
 The project demonstrates how Python and statistical methods can be used to examine salary patterns, evaluate uncertainty, and support evidence-based managerial decisions.
+
+## Dataset Source
+
+The dataset used in this project was obtained from Kaggle.
+
+- **Dataset Name:** Data Science Job Salaries
+- **Platform:** Kaggle
+- **Dataset Creator:** ruchi798
+- **Source:** [Data Science Job Salaries — Kaggle](https://www.kaggle.com/datasets/ruchi798/data-science-job-salaries)
+
+The dataset contains information about salaries, job titles, experience levels, employment types, company locations, and remote-work arrangements in the data science industry.
+
+The original dataset was used as the basis for this analysis. Data validation and preparation were performed before conducting the statistical tests.
+
+### Dataset Files Used
+
+- **`ds_salaries.csv`** — Cleaned salary dataset containing 607 records and 13 columns.
+- **`ds_salaries_prepared.csv`** — Analysis-ready dataset containing 607 records and 19 columns, including additional variables created for statistical analysis.
+
+The additional variables include Job Family, Salary Band, High Salary, Remote Band, Comparable Stratum, and Salary Outlier.
+
+The original Kaggle dataset is credited to its creator. The statistical analysis, derived variables, visualizations, and interpretations were developed for this project.
 
 ## External Reference
 
